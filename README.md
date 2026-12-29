@@ -1,4 +1,4 @@
-# TriMat-AI---A-Multi-Agent-Travel-App
+# TriMate-AI---A-Multi-Agent-Travel-App
 
 ## How ro run
 
